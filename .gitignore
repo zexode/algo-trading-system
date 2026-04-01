@@ -1,0 +1,9 @@
+# created by virtualenv automatically
+venv/
+__pycache__/
+.idea/
+.DS_Store
+cookies.db
+data_cache/
+tkr-tz.db
+*.pyc
